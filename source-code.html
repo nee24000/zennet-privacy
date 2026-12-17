@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Source Code — ZENNET VPN GATE</title>
+  <meta name="description" content="GPLv3 source code and license information for ZENNET VPN GATE" />
+  <style>
+    :root { --bg:#07030f; --card:#160d24; --text:#f8f6ff; --muted:#b7a9cc; --primary:#c084fc; --border:rgba(255,255,255,.10); }
+    * { box-sizing: border-box; }
+    body { margin:0; background:linear-gradient(180deg,#170c2a,#07030f 320px); color:var(--text);
+           font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif;
+           line-height:1.75; font-size:16px; }
+    main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+    .brand { display:flex; align-items:center; gap:12px; margin-bottom:28px; }
+    .logo { width:48px; height:48px; border-radius:50%; object-fit:contain;
+            box-shadow:0 0 26px rgba(192,132,252,.4); }
+    .brand strong { display:block; letter-spacing:.06em; }
+    .brand span { display:block; font-size:11px; letter-spacing:.3em; color:var(--muted); }
+    h1 { font-size:24px; line-height:1.4; margin:0 0 6px; }
+    h2 { font-size:17px; color:var(--primary); margin:30px 0 10px; }
+    p, li { color:var(--muted); font-size:14.5px; }
+    .meta { font-size:12px; color:#8e7aa8; margin-bottom:24px; }
+    .card { background:rgba(192,132,252,.07); border:1px solid rgba(192,132,252,.22); border-radius:16px; padding:16px 18px; }
+    .card strong { color:var(--text); }
+    .card p { margin:6px 0 0; }
+    ul { padding-left:20px; }
+    a { color:var(--primary); }
+    .button { display:inline-block; margin-top:14px; padding:11px 18px; border-radius:12px;
+              border:1px solid rgba(192,132,252,.45); text-decoration:none; font-weight:600; }
+    footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--border); font-size:12px; color:#8e7aa8; }
+    .lang { float:right; font-size:12px; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <img class="logo" src="logo.png" alt="ZENNET" />
+    <div><strong>ZENNET</strong><span>VPN GATE</span></div>
+  </div>
+
+  <h1>Source Code <a class="lang" href="index.html">Home</a></h1>
+  <div class="meta">ZENNET VPN GATE 1.0.25 • GNU GPLv3</div>
+
+  <div class="card">
+    <strong>Open-source license</strong>
+    <p>ZENNET VPN GATE is an independent Flutter/Android client that uses the
+       <a href="https://pub.dev/packages/openvpn_flutter" rel="noopener">openvpn_flutter</a>
+       plugin (GPLv3). The app is therefore distributed under the GNU General Public License v3.0.
+       The corresponding source code is available below.</p>
+  </div>
+
+  <h2>Download the source</h2>
+  <p>The archive contains the Dart/Flutter app source, Android project, resources, tests,
+     build configuration, and the GPLv3 license text. It does not contain signing keys or passwords.</p>
+  <p><a class="button" href="zennet-vpn-gate-source.zip">Download source archive (.zip)</a></p>
+  <p>Direct link: <a href="zennet-vpn-gate-source.zip">https://nee24000.github.io/zennet-privacy/zennet-vpn-gate-source.zip</a></p>
+
+  <h2>Build from source</h2>
+  <ol>
+    <li>Install Flutter 3.50 or newer and the Android SDK.</li>
+    <li>Unzip the archive and run <code>flutter pub get</code>.</li>
+    <li>Run <code>flutter build apk --release</code> or <code>flutter build appbundle --release</code>.</li>
+  </ol>
+  <p>Release signing requires your own keystore; no signing secrets are included in the archive.</p>
+
+  <h2>Third-party components</h2>
+  <ul>
+    <li>openvpn_flutter — GPLv3</li>
+    <li>ics-openvpn / OpenVPN — GPLv2</li>
+    <li>OpenSSL — Apache 2.0</li>
+    <li>Google Mobile Ads SDK — Apache 2.0</li>
+    <li>Flutter and Dart libraries — BSD-style licenses</li>
+  </ul>
+  <p>See <code>THIRD_PARTY_NOTICES.md</code> and <code>LICENSE</code> inside the archive for details.</p>
+
+  <h2>GPLv3 written offer</h2>
+  <p>If you received the app without the source archive, you can request the corresponding source
+     code by email at <a href="mailto:wsinw14@gmail.com?subject=ZENNET%20source%20code%20request">wsinw14@gmail.com</a>.
+     We will provide it within a reasonable period and for at least three years from the date of distribution,
+     as required by GPLv3 section 6.</p>
+
+  <h2>Not affiliated with VPN Gate</h2>
+  <p>“VPN Gate” is a research project of the University of Tsukuba, Japan. ZENNET VPN GATE is an
+     independent client and is not affiliated with, endorsed by, or operated by the VPN Gate project.</p>
+
+  <footer>
+    © 2026 ZENNET. Licensed under GNU GPLv3 where applicable.
+  </footer>
+</main>
+</body>
+</html>
